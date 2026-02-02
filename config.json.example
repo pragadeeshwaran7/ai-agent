@@ -1,0 +1,17 @@
+{
+  "username": "your_username_here",
+  "password": "your_password_here",
+  "headless": true,
+  "excluded_courses": [
+    "Course Name 1",
+    "Course Name 2",
+    "Partial Course Name"
+  ],
+  "ai": {
+    "provider": "ollama",
+    "api_key": "not-needed",
+    "model": "llama2",
+    "base_url": "http://localhost:11434"
+  }
+}
+
